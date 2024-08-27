@@ -6,11 +6,11 @@ module.exports = {
 	externals: { "node:path": "commonjs path" },
 	entry: path.resolve(__dirname, './src/index.tsx'),
 	output: {
-		path: path.resolve(__dirname, './build'),
+		path: path.resolve(__dirname, './dist'),
 		filename: 'bundle.js',
 		publicPath: '/'
 	},
-	mode: 'development',
+	mode: 'production',
 	resolve: {
 		extensions: ['.ts', '.tsx', '.js'],
 	},
