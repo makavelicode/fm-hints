@@ -1,0 +1,3946 @@
+[
+    {
+        "text": "When viewing your players' profile you can check his progress in training over the past 12 months by selecting his name whilst on the 'Individual' sub-tab on the 'Training' screen.",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner",
+        "id": 1,
+        "translation": ""
+    },
+    {
+        "text": "You can place job advertisements for staff by visiting the 'Staff' section from the Sidebar and then 'Place Advert' from within 'Job Centre'.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 2,
+        "translation": ""
+    },
+    {
+        "text": "When adding a manager to the game you can take control of a random team by clicking on 'Pick a Team for Me'.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 3,
+        "translation": ""
+    },
+    {
+        "text": "When adding a manager to the game you can choose your past footballing experience by selecting the 'Past Experience' dropdown menu.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 4,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a player profile you can take a look at his injury history by selecting the 'Injuries' sub-tab from the 'History' tab.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 5,
+        "translation": ""
+    },
+    {
+        "text": "You can view all the transfers from around the game world by selecting the 'World' menu then selecting a continent before finally selecting 'Transfers'.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 6,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a league table you can look at a graph of a team's progress throughout the season by clicking on the team's position.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 7,
+        "translation": ""
+    },
+    {
+        "text": "You can view the annual player awards in the game by selecting the 'World' menu before selecting a continent and then finally 'Awards'.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 8,
+        "translation": ""
+    },
+    {
+        "text": "To compare attributes and statistics between two players, go to the first player's profile, navigate to the 'Comparison' tab and choose a player from the drop-down menu.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 9,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a player's profile from your team you can view a coach report by selecting 'Reports' from the menubar.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 10,
+        "translation": ""
+    },
+    {
+        "text": "When playing with more than one human manager you can switch users by selecting 'Change Manager' from the 'FM' menu.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 11,
+        "translation": ""
+    },
+    {
+        "text": "You can add a new human manager to the game at any time by selecting 'Add New Manager' from the 'FM' menu.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 12,
+        "translation": ""
+    },
+    {
+        "text": "You must respond to all news items that require a response before you can continue the game.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 13,
+        "translation": ""
+    },
+    {
+        "text": "You can find out where a team plays, its stadium capacity and lots of other information on the Information tab.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 14,
+        "translation": ""
+    },
+    {
+        "text": "To quit the game go to 'FM' -> 'Quit Game' from the menubar. Why would you want to do that though?!",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 15,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a profile of a player from your team you can select any of his attributes and view his training history for that attribute over the past 12 months.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 16,
+        "translation": ""
+    },
+    {
+        "text": "Full player status information can be seen by selecting the 'View' menu and then 'Full Player Status' when on the squad screen.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 17,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the team screen, if a player has an icon in the 'Inf' column you can go directly to the related status details section by selecting the icon.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 18,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen you can check the club's past competition history by selecting 'Competitions' from the 'History' tab on the menubar.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 19,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your manager Home screen you can customise which panels are visible by clicking the downward-facing arrow to the top right of each individual panel and selecting another.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 20,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the team screen you can see the player's current season statistics by selecting 'View' -> 'Stats' and selecting the desired competition type.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 21,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can swap two players' positions around by dragging the position button of the player you want to swap onto another player.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 22,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the tactics screen you can save the current tactic to your list of custom tactics by selecting the downward-facing arrow on the tactic name and selecting 'Save' or 'Manage Tactics' to 'Save As'.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 23,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the tactics screen, customise your formation by selecting the 'Overview' menu option before dragging and dropping players into various positions the pitch.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 24,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team screen you can hide the goalkeepers from the squad list by selecting 'Show Filters' and deselecting 'Goalkeepers' from the 'Squads' section.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 25,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team screen you can hide the defenders from the squad list by selecting 'Show Filters' and deselecting 'Defenders' from the 'Squads' section.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 26,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team screen you can hide the midfielders from the squad list by selecting 'Show Filters' and deselecting 'Midfielders' from the 'Squads' section.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 27,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team screen you can hide the attackers from the squad list by selecting 'Show Filters' and deselecting 'Attackers' from the 'Squads' section.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 28,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team screen you can hide the players unavailable for the next game by selecting 'Show Filters' and deselecting 'Unavailable' from the 'Hide Players' section.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 29,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team screen you can hide the players who are on loan or on trial at the club by selecting 'Show Filters' and deselecting 'On loan or trial' from the 'Hide Players' section.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 30,
+        "translation": ""
+    },
+    {
+        "text": "You can add other teams' players to your shortlist by right-clicking on them and selecting 'Add To Shortlist' from the pop-up menu.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 31,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen you can view a list of staff at the club by selecting the 'Staff' tab on the menubar.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 32,
+        "translation": ""
+    },
+    {
+        "text": "You can save your game by selecting 'FM' -> 'Save Game'.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 33,
+        "translation": ""
+    },
+    {
+        "text": "You can save your game by holding down  and pressing the 'S' key on your keyboard when default keyboard shortcuts are enabled.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 34,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can set up specific free kick instructions for players by selecting 'Set Pieces' -> 'Free Kicks' from the Menu bar on the Tactics screen.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 35,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can set up specific corner instructions for players by selecting 'Set Pieces' -> 'Corners' from the Menu bar on the Tactics screen.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 36,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can set up specific throw-in instructions for players by selecting 'Set Pieces' -> 'Throw-Ins' from the Menu bar on the Tactics screen.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 37,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can set up a priority order for your captains by selecting the 'Captains' option from the Menu bar on the Tactics screen.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 38,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can set up a priority order of penalty takers by selecting 'Set Pieces' -> 'Penalties' from the Tactics screen and dragging players onto the list accordingly.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 39,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can set up a priority order for your left and right corner takers by selecting 'Tactics' -> 'Set Pieces' from the squad panel and dragging players onto the list.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 40,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can set up a priority order for your left and right throw in takers by selecting 'Tactics' -> 'Set Pieces' from the squad panel and dragging players onto the list.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 41,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can delete, import and export your tactics by selecting 'Manage Tactics...' from the dropdown menu on each created tactic.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 42,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your tactics screen you can remove a picked player by selecting him from the 'Player' column and choosing either somebody else or selecting 'Remove From Position'.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 43,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team screen you can remove a picked player by selecting the position from the 'PKD' menu and choosing 'Remove From Position'.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 44,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team screen you can drag a player from the squad list 'PKD' button onto the positions in the top row to select or swap a player in that position.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 45,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team screen you can select a position in the top row to remove a player from that position.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 46,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the 'Add New Manager' screen you can set a favourite club by using the 'Favourite Team' option.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 47,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the 'Add New Manager' screen you can set up to three additional favourite clubs from the 'Likes' sub-tab.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 48,
+        "translation": ""
+    },
+    {
+        "text": "You can continue the game by pressing the spacebar on your keyboard.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 49,
+        "translation": ""
+    },
+    {
+        "text": "Hovering your mouse cursor over column headings on any screen will pop-up a tool-tip with further information.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 50,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the preferences screen you can change the currency displayed in the game by changing the 'Currency' option in the 'General' section of the 'Overview' tab.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 51,
+        "translation": ""
+    },
+    {
+        "text": "You can access your home screen at any time by pressing F2 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 52,
+        "translation": ""
+    },
+    {
+        "text": "You can access your first-team squad at any time by pressing F3 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 53,
+        "translation": ""
+    },
+    {
+        "text": "You can access your Inbox at any time by pressing F4 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 54,
+        "translation": ""
+    },
+    {
+        "text": "You can access the player search screen at any time by pressing F5 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 55,
+        "translation": ""
+    },
+    {
+        "text": "You can access your shortlist screen at any time by pressing F6 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 56,
+        "translation": ""
+    },
+    {
+        "text": "You can access your scout search screen at any time by pressing F7 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 57,
+        "translation": ""
+    },
+    {
+        "text": "You can access your staff screen at any time by pressing F8 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 58,
+        "translation": ""
+    },
+    {
+        "text": "You can access your transfers screen at any time by pressing F9 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 59,
+        "translation": ""
+    },
+    {
+        "text": "You can access your first-team fixtures screen at any time by pressing F10 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 60,
+        "translation": ""
+    },
+    {
+        "text": "You can access your club information screen at any time by pressing F11 on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 61,
+        "translation": ""
+    },
+    {
+        "text": "You can access the game status screen at any time by pressing Shift and the G key at the same time on your keyboard when default keyboard shortcuts are in use.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 62,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a player profile, you can analyse his performances for the season in more detail by selecting 'Stats' from the 'Reports' menu.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 63,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a player profile, you can view their favoured personnel and the players they have good relationships with by selecting the 'Information' section from their 'Overview' tab.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 64,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the Main Menu, selecting 'Load Last Game' will load the most recently saved game.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 65,
+        "translation": ""
+    },
+    {
+        "text": "When on any match screen, selecting the number in the Notable Events section indicating the minute a goal was scored will show a replay. Please note, this is only available if the match has been played in a competition (or appropriate stage) set to use Full Detail.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 66,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your team's fixture screen you can view past meetings against opponents by selecting the table row indicator and then clicking on the 'Past Meetings' button.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 67,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a national team screen you can find out who are considered the top players for the nation from the appropriate panel on their 'Overview' screen.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 68,
+        "translation": ""
+    },
+    {
+        "text": "You can change your default home page by selecting 'Bookmark' -> 'Set this page as home page' from the 'World' menu.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 69,
+        "translation": ""
+    },
+    {
+        "text": "You can find out the average age of a squad by clicking on a team's squad screen, followed by 'Team Report' and then the 'Facts' sub-tab.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 70,
+        "translation": ""
+    },
+    {
+        "text": "You can find out the general personality of a squad on the 'General' screen from the team's 'Overview' dropdown.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 71,
+        "translation": ""
+    },
+    {
+        "text": "You can find out the estimated value of a club on the 'General' screen from the team's 'Overview' dropdown.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 72,
+        "translation": ""
+    },
+    {
+        "text": "You can find out a club's fierce rivals and other rivals on the 'General' screen from the team's 'Overview' dropdown.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 73,
+        "translation": ""
+    },
+    {
+        "text": "You can find out the kit colours of a club on the club Overview screen.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 74,
+        "translation": ""
+    },
+    {
+        "text": "You can customise the keyboard shortcuts used in the game by selecting 'FM' -> 'Preferences' from the menubar, then the 'Shortcuts' sub-tab on the 'Preferences' screen.",
+        "new": "true",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 75,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the 'Add New Manager' screen you can set a second nationality for your manager by using the 'Second Nationality' option.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 76,
+        "translation": ""
+    },
+    {
+        "text": "Clicking on the national flag icon on any screen will take you to the nation overview screen.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 77,
+        "translation": ""
+    },
+    {
+        "text": "When a player is listed in orange, it indicates he is currently on your shortlist.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 78,
+        "translation": ""
+    },
+    {
+        "text": "When viewing the 'Preferences' screen, you can set up your game to save automatically after a specified amount of time by using the 'Saving' section on the 'Overview' tab.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 79,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Wnt' icon indicates that a club is interested in the player.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 80,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Bid' icon indicates that a club has made a transfer offer for the player.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 81,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Trn' icon indicates that the player has a future transfer agreed with another club.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 82,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Req' icon indicates that the player has been placed on the transfer list at his own request.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 83,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Unh' icon indicates that the player is currently unhappy.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 84,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Fut' icon indicates that the player is unsure about his future.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 85,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Ctr' icon indicates that the player is currently out of contract at the club.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 86,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Ine' icon indicates that the player is ineligible to play in the next match.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 87,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Loa' icon indicates that the player has been made available for loan.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 88,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Int' icon indicates that the player is currently away on international duty.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 89,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Lst' icon indicates that the player has been placed on the transfer list by the club.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 90,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Fgn' icon indicates that the player is foreign.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 91,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Inj' icon indicates that the player is currently injured.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 92,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Frt' icon indicates that the player is leaving on a free transfer at the end of his contract.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 93,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'PR' icon indicates that the player has reacted to a media comment.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 94,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Cup' icon indicates that the player is cup-tied and ineligible to play in the cup match.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 95,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Rst' icon indicates that the player is in need of a rest.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 96,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Sus' icon indicates that the player is currently suspended.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 97,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Yel' icon indicates that the player is one yellow card away from picking up a suspension.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 98,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Yth' icon indicates that the player is on a youth contract.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 99,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Hol' icon indicates that the player is currently away on holiday.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 100,
+        "translation": ""
+    },
+    {
+        "text": "When a 'Wp' icon appears next to a player's name, this indicates that the player requires a work permit before he can play.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 101,
+        "translation": ""
+    },
+    {
+        "text": "When viewing a team screen or person list, a 'Slt' icon indicates that the player has a slight concern about something.",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 102,
+        "translation": ""
+    },
+    {
+        "text": "A wealth of statistical information on your team can be found in the Team Report section.",
+        "new": "true",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 103,
+        "translation": ""
+    },
+    {
+        "text": "At your fixtures and results screen you can opt to view specific competitions by clicking the 'Show Filters' button and choosing the required competition.",
+        "new": "true",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 104,
+        "translation": ""
+    },
+    {
+        "text": "You can view all the past goalscorers from a previous match by selecting 'Views' -> 'Goalscorers' while at your team's fixtures and results screen.",
+        "new": "true",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 105,
+        "translation": ""
+    },
+    {
+        "text": "It is easy to repeat any incidents missed in a match or relive those excellent moments. Use the Notable Events section to view a replay by selecting the minute in which it happened.",
+        "new": "true",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 106,
+        "translation": ""
+    },
+    {
+        "text": "In order to submit an international squad you can select 'Confirm Squad' from either the news item that asks for the squad submission, or by the actions menu available on the squad screen itself.",
+        "new": "true",
+        "category": "GUI",
+        "level": "Beginner",
+        "id": 107,
+        "translation": ""
+    },
+    {
+        "text": "To restore column sorting on the Squad and/or Tactics screens to their defaults, simply hold down the Shift button on your keyboard before clicking 'Pkd', 'Position', and then finally 'Name'.",
+        "new": "true",
+        "category": "GUI",
+        "level": "Advanced",
+        "id": 108,
+        "translation": ""
+    },
+    {
+        "text": "When choosing your captain, the most important attribute to consider is his leadership.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 109,
+        "translation": ""
+    },
+    {
+        "text": "A player with a high penalty-taking attribute is likely to be a good choice to take your spot-kicks.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 110,
+        "translation": ""
+    },
+    {
+        "text": "A player with a high corner attribute would be a good choice to take your corners.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 111,
+        "translation": ""
+    },
+    {
+        "text": "If you want to be a danger from throw-ins, choose a player with a high long throws attribute to take them.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 112,
+        "translation": ""
+    },
+    {
+        "text": "With the right guidance a youngster described as a 'Wonderkid' could become a world class player.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 113,
+        "translation": ""
+    },
+    {
+        "text": "Withdrawing a player from international duty with his national team may adversely affect his morale, or worse, cause the player to dislike you.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 114,
+        "translation": ""
+    },
+    {
+        "text": "Rejecting a job offer from another club will improve your popularity with your club's board and the fans.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 115,
+        "translation": ""
+    },
+    {
+        "text": "Players with high adaptability are less likely to get homesick as they are better able to adjust to new countries and cultures.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 116,
+        "translation": ""
+    },
+    {
+        "text": "Teams in a strong financial position who consistently fill out their stadiums are prime candidates for stadium expansion.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 117,
+        "translation": ""
+    },
+    {
+        "text": "The board may decide to build a new stadium if you don't own your current ground or if you are unable to expand it further.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 118,
+        "translation": ""
+    },
+    {
+        "text": "Sending youngsters out on loan is a great way for them to get competitive match experience.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 119,
+        "translation": ""
+    },
+    {
+        "text": "When a player has just returned from injury it's a good idea to build his match fitness up through reserve fixtures and then slowly reintroduce him back into the first-team.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 120,
+        "translation": ""
+    },
+    {
+        "text": "The key attributes required for a player in a specific position and role are highlighted on their player profile for the 'Role and Duty' selected. Pay close attention to these in order to get the most out of his performances.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 121,
+        "translation": ""
+    },
+    {
+        "text": "Be wary when declaring an interest in another job. Your current employers may not take too kindly to you casting glances elsewhere.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 122,
+        "translation": ""
+    },
+    {
+        "text": "You can increase your popularity with your club's board if you deny speculation in the media that links you to another job.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 123,
+        "translation": ""
+    },
+    {
+        "text": "You can improve squad morale by winning football matches or rewarding them with new contracts.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 124,
+        "translation": ""
+    },
+    {
+        "text": "You can damage a player's morale if you continuously make offers for players at other clubs who play in the same position.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 125,
+        "translation": ""
+    },
+    {
+        "text": "Be careful when asking an injured player to take an injection and play through the pain barrier for a game. There is a risk that you may upset him so save these instances for really important matches.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 126,
+        "translation": ""
+    },
+    {
+        "text": "One of the best ways to ensure you do not run into debt is by keeping an eye on your total wage budget. The board will be more appreciative if you stay within the limits set.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 127,
+        "translation": ""
+    },
+    {
+        "text": "When managing a low profile club, arranging friendly games during the pre-season against high profile teams is a great way to boost your club's finances through additional gate receipts.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 128,
+        "translation": ""
+    },
+    {
+        "text": "Having players in your squad who list one another as favoured personnel will generally benefit the team.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 129,
+        "translation": ""
+    },
+    {
+        "text": "When negotiating contract terms with a player, you should consider how additional bonuses may impact your club's finances.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 130,
+        "translation": ""
+    },
+    {
+        "text": "When setting club competition bonuses, a higher bonus is likely to motivate your players more, but be careful not to stretch the finances too thinly.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 131,
+        "translation": ""
+    },
+    {
+        "text": "When setting club competition bonuses, a low bonus may save the club a lot of money, but it may also upset or demoralise your players.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 132,
+        "translation": ""
+    },
+    {
+        "text": "Allowing a player to play for your reserve or equivalent team could prove useful for members of your first-team squad who are just on their way back from an injury lay-off or who are lacking match fitness.",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner",
+        "id": 133,
+        "translation": ""
+    },
+    {
+        "text": "When joining a new club as Manager, staff who were at the club before you joined will always accept 'Mutual Termination' of their contract.",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced",
+        "id": 134,
+        "translation": ""
+    },
+    {
+        "text": "Frequently altering the squad status of a player risks unsettling him and may make him unhappy.",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced",
+        "id": 135,
+        "translation": ""
+    },
+    {
+        "text": "Players aged 24 and above are less likely to see dramatic improvements to their attributes through training or natural progression.",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced",
+        "id": 136,
+        "translation": ""
+    },
+    {
+        "text": "Goalkeepers will generally peak and enjoy their best footballing years between the ages of 31 and 35.",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced",
+        "id": 137,
+        "translation": ""
+    },
+    {
+        "text": "Defenders will generally peak and enjoy their best footballing years between the ages of 27 and 32.",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced",
+        "id": 138,
+        "translation": ""
+    },
+    {
+        "text": "Midfielders will generally peak and enjoy their best footballing years between the ages of 27 and 32.",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced",
+        "id": 139,
+        "translation": ""
+    },
+    {
+        "text": "Strikers will generally peak and enjoy their best footballing years between the ages of 26 and 31.",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced",
+        "id": 140,
+        "translation": ""
+    },
+    {
+        "text": "Players will naturally develop their mental attributes through experience as they get older.",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced",
+        "id": 141,
+        "translation": ""
+    },
+    {
+        "text": "Physical attributes decline naturally and sometimes dramatically towards the end of their playing careers.",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced",
+        "id": 142,
+        "translation": ""
+    },
+    {
+        "text": "You can check out what past club stars and favourites are doing now by clicking the 'Where Are They Now' option from the 'Best Eleven' screen.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 143,
+        "translation": ""
+    },
+    {
+        "text": "You can ask your board to relay the pitch if it has fallen into a poor state.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 144,
+        "translation": ""
+    },
+    {
+        "text": "You can manually balance the funds allotted to you between the transfer and wage budgets. To do this, adjust the slider on the Budget Adjustment panel in the Club Vision screen, then click 'Confirm'. This is particularly useful if your board are unwilling to give you any more transfer or wage funds.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 145,
+        "translation": ""
+    },
+    {
+        "text": "If your club have not been packing out the stands, the board will consider allocating a match a 'fan day', where offers are made to allow fans into the stadium cut-price.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 146,
+        "translation": ""
+    },
+    {
+        "text": "A Head of Youth Development will mainly influence the personalities of your annual youth intake. In some cases they will affect the type of player being produced by your academy; for example their positions, roles, and attributes.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 147,
+        "translation": ""
+    },
+    {
+        "text": "Junior Coaching helps to determine the quality of newgen produced at a club.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 148,
+        "translation": ""
+    },
+    {
+        "text": "Youth Recruitment helps to determine the quality of newgen produced at a club.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 149,
+        "translation": ""
+    },
+    {
+        "text": "Youth Facilities help to determine the quality of newgen produced at a club.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 150,
+        "translation": ""
+    },
+    {
+        "text": "Training Facilities help to determine the progression rate for all players in your club.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 151,
+        "translation": ""
+    },
+    {
+        "text": "Though it's becoming outdated, the offside trap is still a high risk, high reward tool for high pressing systems. Defenders need good Work Rate, Stamina, Anticipation, Concentration and Teamwork to make them work.",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner",
+        "id": 152,
+        "translation": ""
+    },
+    {
+        "text": "Players who are transfer listed are generally available at a knock-down price and are easier to sign.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 153,
+        "translation": ""
+    },
+    {
+        "text": "When approaching to sign a player on a free-transfer who is under the age of 24, the buying club will have to pay the selling club compensation.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 154,
+        "translation": ""
+    },
+    {
+        "text": "All incoming and outgoing transfer dealings can be handled within the 'Transfer Centre', which easily allows you to see all the important transfer details on one screen.",
+        "new": "true",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 155,
+        "translation": ""
+    },
+    {
+        "text": "You can reject or accept multiple transfer bids for the same or different players at the transfer centre. Use  or  to select the desired players and select 'Accept' or 'Reject'.",
+        "new": "true",
+        "category": "Transfers",
+        "level": "Advanced",
+        "id": 156,
+        "translation": ""
+    },
+    {
+        "text": "Signing a player with a massive reputation can provide a commercial windfall through shirt sales.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 157,
+        "translation": ""
+    },
+    {
+        "text": "A player may be more willing to sign for a club if they are one of his favourite teams.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 158,
+        "translation": ""
+    },
+    {
+        "text": "If you offer an injured player to clubs, they are less likely to show interest until the player is over his injury.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 159,
+        "translation": ""
+    },
+    {
+        "text": "A club may have more luck in signing a player if they are one of his favoured clubs.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 160,
+        "translation": ""
+    },
+    {
+        "text": "Praising another manager in the media and building friendships with other managers may help your chances of having a transfer bid accepted for one of their players.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 161,
+        "translation": ""
+    },
+    {
+        "text": "Making enemies with other managers by openly criticising them may damage your chances of having a transfer bid accepted for one of their players.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 162,
+        "translation": ""
+    },
+    {
+        "text": "Be careful when declaring interest in a player as you can unsettle those at your club who play in the same position.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 163,
+        "translation": ""
+    },
+    {
+        "text": "When sending a player out on a window-to-window loan he can only be recalled during an open transfer window.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 164,
+        "translation": ""
+    },
+    {
+        "text": "When sending a player out on loan, a club can prevent him from becoming cup-tied by ensuring the 'Can play in cup matches' clause is not active.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 165,
+        "translation": ""
+    },
+    {
+        "text": "When trying to sign a player from another club who is on a long-term contract, be prepared that you may have to pay more than his estimated value to land him.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 166,
+        "translation": ""
+    },
+    {
+        "text": "To avoid losing your players to other clubs on free transfers, you should look to renew contracts for those who are in the final year of their deal.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 167,
+        "translation": ""
+    },
+    {
+        "text": "You can offer contracts to virtual 'greyed out' players from your own team. This is particularly useful if you're a low profile club and in need of players.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Advanced",
+        "id": 168,
+        "translation": ""
+    },
+    {
+        "text": "To increase your chances of selling a player, go to his profile and click 'Offer To Clubs' from the 'Transfer' button.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Advanced",
+        "id": 169,
+        "translation": ""
+    },
+    {
+        "text": "If you offer too many of your players to other clubs in a short space of time, you may damage your team's morale as other players become worried that they're next in line.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Advanced",
+        "id": 170,
+        "translation": ""
+    },
+    {
+        "text": "Setting a player's playing time to 'surplus to requirements' will increase the chances of him agreeing terms with another club.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Advanced",
+        "id": 171,
+        "translation": ""
+    },
+    {
+        "text": "The game clock will stop at more regular intervals on transfer window deadline day to give clubs a chance to rush through last-minute deals.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Advanced",
+        "id": 172,
+        "translation": ""
+    },
+    {
+        "text": "Trialists are not allowed to play in competitive matches unless specified in the league rules. They are generally only eligible to play in friendly games or reserve team fixtures.",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Advanced",
+        "id": 173,
+        "translation": ""
+    },
+    {
+        "text": "You can sign a player that has played competitive matches for two different clubs in the same season, but he will not be eligible to play until that season has finished. There is an exception for players moving from a league played across two calendar years (e.g. 2015-16) to one played out entirely within one year.",
+        "new": "true",
+        "category": "Transfers",
+        "level": "Advanced",
+        "id": 174,
+        "translation": ""
+    },
+    {
+        "text": "When managing a lower league club, you may be invited to an exit trials match. At this match, players released by their club will be playing to showcase their talents and hopefully pick up a new club.",
+        "new": "true",
+        "category": "Transfers",
+        "level": "Beginner",
+        "id": 175,
+        "translation": ""
+    },
+    {
+        "text": "You can get your Assistant Manager to arrange pre-season friendly games on the 'First Team' section under the 'Staff Responsibilities' section within the 'Staff' screen.",
+        "new": "false",
+        "category": "Assistant Manager",
+        "level": "Beginner",
+        "id": 176,
+        "translation": ""
+    },
+    {
+        "text": "You can delegate the task of renewing your players' contracts from the 'Staff Responsibilities' screen.",
+        "new": "false",
+        "category": "Assistant Manager",
+        "level": "Beginner",
+        "id": 177,
+        "translation": ""
+    },
+    {
+        "text": "When viewing your squad screen you can get your Assistant Manager to pick your squad for a match by clicking the 'Quick Pick' option.",
+        "new": "false",
+        "category": "Assistant Manager",
+        "level": "Beginner",
+        "id": 178,
+        "translation": ""
+    },
+    {
+        "text": "The relationships that form between the backroom staff can typically grow in stature over time. This can mean that backroom staff, who have each other set as favourite staff, may leave the club together when the manager is sacked or gets a new job.",
+        "new": "false",
+        "category": "Assistant Manager",
+        "level": "Beginner",
+        "id": 179,
+        "translation": ""
+    },
+    {
+        "text": "Players who are very versatile are more likely to successfully retrain to a new position.",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner",
+        "id": 180,
+        "translation": ""
+    },
+    {
+        "text": "Players who are very versatile are less likely to lose new positions they've learned through retraining when they're not playing or retraining the position.",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner",
+        "id": 181,
+        "translation": ""
+    },
+    {
+        "text": "When managing a semi-professional club, it's a good idea to try and tie down key players to full-time contracts to maximise their training time.",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner",
+        "id": 182,
+        "translation": ""
+    },
+    {
+        "text": "Staff on part-time contracts have less time to train players than full-time staff.",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner",
+        "id": 183,
+        "translation": ""
+    },
+    {
+        "text": "Intense physical training is best carried out in pre-season, before the domestic season is under way.",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner",
+        "id": 184,
+        "translation": ""
+    },
+    {
+        "text": "Too much intense physical training during the season is likely to tire your players out faster and increase the risk of injuries.",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner",
+        "id": 185,
+        "translation": ""
+    },
+    {
+        "text": "Player's attributes will naturally decrease during the off-season, when they are away on holiday or doing very little training.",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner",
+        "id": 186,
+        "translation": ""
+    },
+    {
+        "text": "Remember that your youth players are still developing and as such will tire quicker. Be considerate with your workloads when devising youth schedules.",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner",
+        "id": 187,
+        "translation": ""
+    },
+    {
+        "text": "You can find out the level of scouting knowledge your club has by viewing the 'Knowledge' tab on the Menu bar within the 'Scouting' screen.",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Beginner",
+        "id": 188,
+        "translation": ""
+    },
+    {
+        "text": "Your club's level of scouting knowledge can be increased by either signing scouts who already have a large knowledge base, acquiring an affiliate club or by sending your existing scouts out to investigate new territories.",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Beginner",
+        "id": 189,
+        "translation": ""
+    },
+    {
+        "text": "Scouting your next opposition will give you an insight into their tactics and key players and help you plan your tactical approach for the game.",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Beginner",
+        "id": 190,
+        "translation": ""
+    },
+    {
+        "text": "If you are managing a national team, it is possible for you to scout players eligible for selection.",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Beginner",
+        "id": 191,
+        "translation": ""
+    },
+    {
+        "text": "Parent clubs automatically expand their scouting network by using scouting knowledge from feeder clubs.",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Advanced",
+        "id": 192,
+        "translation": ""
+    },
+    {
+        "text": "When signing scouts from a foreign country, your team will benefit from the scout's knowledge of players from that nation.",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Advanced",
+        "id": 193,
+        "translation": ""
+    },
+    {
+        "text": "Scouting a player more than once will increase the likelihood of the scout finding out more about his strengths and weaknesses.",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Advanced",
+        "id": 194,
+        "translation": ""
+    },
+    {
+        "text": "The more scouting knowledge your club has, the more players will appear on the player search screen.",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Advanced",
+        "id": 195,
+        "translation": ""
+    },
+    {
+        "text": "Assigning a scout to 'Scout Next Opposition' and to a country/region in another continent will result in that scout spending a lot of time travelling rather than actually scouting players.",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Advanced",
+        "id": 196,
+        "translation": ""
+    },
+    {
+        "text": "Reports are automatically carried out on all players sent out on loan and can be accessed from the Development Centre.",
+        "new": "true",
+        "category": "Scouting",
+        "level": "Advanced",
+        "id": 197,
+        "translation": ""
+    },
+    {
+        "text": "The quickest way to scout any available game object such as a player or a team or a competition is to right-click and select the 'Scout' menu from option before choosing the member of staff you wish to compile the report.",
+        "new": "true",
+        "category": "Scouting",
+        "level": "Advanced",
+        "id": 198,
+        "translation": ""
+    },
+    {
+        "text": "A higher line of engagement instructs players to actively press the opponent in possession further up the pitch. The first player will trigger the press, then the supporting players will support by blocking passing lanes, with freedom to move further away from their tactical position to disrupt the opponent's build-up.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 199,
+        "translation": ""
+    },
+    {
+        "text": "A much higher line of engagement instructs players to actively press the opponent in possession much further up the pitch. The first player will trigger the press, then the supporting players will support by blocking passing lanes, with freedom to move further away from their tactical position to disrupt the opponent's build-up.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 200,
+        "translation": ""
+    },
+    {
+        "text": "A lower line of engagement instructs players to wait until the opposition come towards them before engaging them in a pressing game. The first player is unlikely to trigger the press, but will instead look to block passing lanes. Other players will follow suit while retaining much of their tactical positioning as they bid to condense the available space to play in.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 201,
+        "translation": ""
+    },
+    {
+        "text": "A much lower line of engagement instructs players to wait until the opposition come much closer them before engaging them in a pressing game. The first player is highly unlikely to trigger the press, but will instead look to block passing lanes. Other players will follow suit while retaining much more of their tactical positioning as they bid to condense the available space to play in.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 202,
+        "translation": ""
+    },
+    {
+        "text": "When an icon with an orange cross appears next to a player it indicates he is carrying a knock.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 203,
+        "translation": ""
+    },
+    {
+        "text": "Using easy or normal tackling in a match will reduce the risk of your team picking up cautions or red cards, particularly if the game is being officiated by a strict referee.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 204,
+        "translation": ""
+    },
+    {
+        "text": "Be aware of how the weather can affect your team's performances. Bad conditions are more likely to penalise those who play a short passing game, try adopting a more direct style at times like this.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 205,
+        "translation": ""
+    },
+    {
+        "text": "Players with low stamina may tire and struggle to play at their best, particularly in poor weather conditions or high tempo games.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 206,
+        "translation": ""
+    },
+    {
+        "text": "When watching a match you can keep an eye on the opposing team's formation and changes made during the game by using the Touchline Tablet.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 207,
+        "translation": ""
+    },
+    {
+        "text": "There are a veritable wealth of player roles which carry subtle changes depending on the duty they're paired with. Pay close attention to the information presented with each as it will affect the performances of the player accordingly.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 208,
+        "translation": ""
+    },
+    {
+        "text": "Constantly changing your tactic and making dramatic alterations to the style of play will not help your players settle or find their rhythm and is likely to have an adverse affect on the team's performances.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 209,
+        "translation": ""
+    },
+    {
+        "text": "Time-Wasting is useful late in the game but be sensible - employ it too early it can backfire and cost you the game.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 210,
+        "translation": ""
+    },
+    {
+        "text": "Taking the time to set up player positions on set-pieces can be very rewarding. Taking advantage in these situations is often the difference between a draw and a win.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 211,
+        "translation": ""
+    },
+    {
+        "text": "Allowing your players to close down often will naturally put the opposition players under duress, but be aware that good players will find ways to avoid pressure and expose your team.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 212,
+        "translation": ""
+    },
+    {
+        "text": "Players who pick up knocks but have no injury indicator may be able to shake off their injury and return to a good level of fitness later in the game.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 213,
+        "translation": ""
+    },
+    {
+        "text": "Determination can be a key attribute. Players with low determination usually react badly to going a goal down.",
+        "new": "false",
+        "category": "Match",
+        "level": "Beginner",
+        "id": 214,
+        "translation": ""
+    },
+    {
+        "text": "If you find you're leaving too much space behind your defence, try adjusting your defensive line.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 215,
+        "translation": ""
+    },
+    {
+        "text": "When playing against a strong team, you may get some success by playing on the counter attack. This can be particularly effective when playing away from home.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 216,
+        "translation": ""
+    },
+    {
+        "text": "When trying to hang onto a result, a good way to wind down the clock is to employ time wasting tactics in the latter stages of a game.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 217,
+        "translation": ""
+    },
+    {
+        "text": "Defenders with low concentration are more prone to making costly mistakes in defence.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 218,
+        "translation": ""
+    },
+    {
+        "text": "Strikers with low composure are more prone to buckling under the pressure and missing one-on-one opportunities to score.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 219,
+        "translation": ""
+    },
+    {
+        "text": "New signings need time to settle in and gel with their new team-mates.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 220,
+        "translation": ""
+    },
+    {
+        "text": "Too many new signings in a short space of time can upset the balance and rhythm of your team.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 221,
+        "translation": ""
+    },
+    {
+        "text": "Foreign players with a distinctly different football cultural upbringing may take a while to settle into playing a different style of play.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 222,
+        "translation": ""
+    },
+    {
+        "text": "The 'Pass Into Space' team instruction will encourage your players to look to pass the ball into open areas of the pitch for their team-mates to run on to, rather than directly into a team-mate's feet. This is ideally employed when your team possesses quick players who will be able to reach the ball ahead of the opponent and can take advantage of the extra space.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 223,
+        "translation": ""
+    },
+    {
+        "text": "The 'Shoot On Sight' team instruction will encourage your players to take a shot at goal as soon as an opportunity presents itself. This can be effective if your team includes a number of capable finishers, but also increases the number of low-percentage efforts from distance.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 224,
+        "translation": ""
+    },
+    {
+        "text": "The 'Work Ball Into Box' team instruction will encourage your players to attempt to play their way into attacking positions with patience and creativity. This is ideally employed when your team features quality attacking playmakers and effective passers, but is a strategy which may struggle to break down well-organised teams that defend low.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 225,
+        "translation": ""
+    },
+    {
+        "text": "The 'Focus Play Through The Middle' team instruction will encourage your players to contract the pitch and play the majority of the game in central areas. This is ideally employed when your central players are among your most effective, or when the opposition is struggling at centre-back or in central midfield.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 226,
+        "translation": ""
+    },
+    {
+        "text": "The 'Overlap' team instructions will encourage your wider players to hold on to the ball and wait for the full-back to overlap them into an attacking position. This is ideally employed when you have a very effective attacking full-back and can be an additional tool in breaking down tough defences.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 227,
+        "translation": ""
+    },
+    {
+        "text": "The 'Get Stuck In' touchline instruction will encourage your players to be more aggressive in the tackle and assert themselves on the opposition in a bid to get the upper hand psychologically and physically.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 228,
+        "translation": ""
+    },
+    {
+        "text": "The 'Stay on Feet' touchline instruction will encourage your players to stay on their feet when tackling rather than diving in and going to ground. This reduces the chances of an opponent hurdling an attempted tackle and leaving your team outnumbered in defence.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 229,
+        "translation": ""
+    },
+    {
+        "text": "The 'Run At Defence' touchline instruction will encourage your players to dribble at defenders when attacking. This is most effective when your team possesses quick and agile dribblers who can beat their man and take full advantage of their abilities.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 230,
+        "translation": ""
+    },
+    {
+        "text": "The 'Play Out Of Defence' touchline instruction will encourage your defenders to look to build attacks from the back with shorter passing rather than a more primitive long-ball forward.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 231,
+        "translation": ""
+    },
+    {
+        "text": "The 'Hit Early Crosses' touchline instruction will encourage your players to put crosses in almost as soon as they pick the ball up in wide positions. This can be an effective strategy if you also have forwards with high off the ball and anticipation ratings, as they will be able to take full advantage by reacting first.",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 232,
+        "translation": ""
+    },
+    {
+        "text": "A player is more likely to agree to a rest if he is starting to feel jaded, especially after a tough prolonged period of games.",
+        "new": "false",
+        "category": "Player Interaction",
+        "level": "Advanced",
+        "id": 233,
+        "translation": ""
+    },
+    {
+        "text": "When resting a player, choose the length of rest carefully as many players don't enjoy being out of action for too long.",
+        "new": "false",
+        "category": "Player Interaction",
+        "level": "Advanced",
+        "id": 234,
+        "translation": ""
+    },
+    {
+        "text": "It is possible to check on your fans' confidence. This can be an important indication of whether your team is heading in the right direction and producing the expected results.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner",
+        "id": 235,
+        "translation": ""
+    },
+    {
+        "text": "Parent clubs are more open to accepting loan offers from their feeder clubs than other teams.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 236,
+        "translation": ""
+    },
+    {
+        "text": "Players at parent clubs are more open to accepting loan offers from feeder clubs where a loan agreement exists between the teams.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 237,
+        "translation": ""
+    },
+    {
+        "text": "During an impending board takeover, an enforced transfer embargo will prevent clubs from signing new players until the takeover is complete.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 238,
+        "translation": ""
+    },
+    {
+        "text": "Criticising referees too often could land you a touchline ban, forcing you to leave the next match in the hands of your Assistant Manager.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 239,
+        "translation": ""
+    },
+    {
+        "text": "You can see a detailed form breakdown for any player in your squad by selecting the 'Reports' Menu bar option and then 'Form'.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 240,
+        "translation": ""
+    },
+    {
+        "text": "You can offer any non-player a role amongst your international team's backroom staff by selecting the 'National Team' action menu from their profile and choosing the desired role.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 241,
+        "translation": ""
+    },
+    {
+        "text": "You can view the international world rankings by selecting the 'World' menu, followed by 'World', and then 'Rankings' from the left-most column.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 242,
+        "translation": ""
+    },
+    {
+        "text": "As an international manager, you can keep up with how potential call-ups and current squad players are faring at club level by selecting 'Request Match Reports' from the 'National Team' menu on their player profile.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 243,
+        "translation": ""
+    },
+    {
+        "text": "Remember that a player will expect appropriate playing time. Don't have too many 'Star Players' if you want to keep everyone happy.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 244,
+        "translation": ""
+    },
+    {
+        "text": "Remember to rotate your starting eleven when possible in order to give all of your players the minutes they want to keep them happy.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 245,
+        "translation": ""
+    },
+    {
+        "text": "When making a new signing be sure to give them a squad status that you will be able to back up with playing time to avoid them becoming unhappy.",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced",
+        "id": 246,
+        "translation": ""
+    },
+    {
+        "text": "Hiring a scout from the country you wish to scout in will result in your club seeing an increase in knowledge of players from that country.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 247,
+        "translation": ""
+    },
+    {
+        "text": "If a club demands an outlandish transfer fee for a player it can be taken as a sign that he is not for sale and you may be better served turning your attention towards alternative targets.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 248,
+        "translation": ""
+    },
+    {
+        "text": "Training is most important to players before they turn 18, after that they will find playing time more beneficial.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 249,
+        "translation": ""
+    },
+    {
+        "text": "Acceleration is how quickly a player can reach top speed (pace) from a standing start. It therefore ties in very closely with the Pace attribute.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 250,
+        "translation": ""
+    },
+    {
+        "text": "Agility reflects how well a player can start, stop, and move in different directions at varying levels of speed (pace). It ties in with the Pace, Acceleration and Balance attributes as they work together in the match engine, especially when a player is running with the ball.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 251,
+        "translation": ""
+    },
+    {
+        "text": "Balance reflects simply how well a player can keep his balance in situations both with and without the ball. With the ball, it refers to how balanced he is running with it and evading opponents, without it, it refers to his balance when facing a player running at him, or his stability when turning/jumping.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 252,
+        "translation": ""
+    },
+    {
+        "text": "Jumping Reach reflects how good a player is at reaching the ball in the air. It indicates the highest point an outfield player can reach with his head. It does not reflect how tall a player is but, when considering his jumping ability, height is considered. For example, a player of 200+cm will still possess a high reach even if he is a poor jumper, and a shorter player will struggle to compete at the same height.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 253,
+        "translation": ""
+    },
+    {
+        "text": "Natural Fitness reflects how good the player's natural level of physical fitness is; how well he stays fit when injured or not training. This will help to determine how quickly players recover from injury, how well they retain their physical attributes as they go past their peak, and how fast they recover between matches.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 254,
+        "translation": ""
+    },
+    {
+        "text": "Pace is a player's top speed. Whereas Acceleration reflects how quickly a player can attain their top speed, Pace is that top speed and together with Stamina and Natural Fitness, is how long they are able to maintain that pace in both short bursts and over the course of a match. A player will naturally be a shade quicker without the ball than with it.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 255,
+        "translation": ""
+    },
+    {
+        "text": "Stamina is a player's ability to endure high-level physical activity for a long period of time. With the demands placed on a player over a nine-month season, players with high attribute ratings for Stamina will be able to perform at their top levels for longer. It ties in directly with Natural Fitness.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 256,
+        "translation": ""
+    },
+    {
+        "text": "A player's Strength is his ability to exert his physical force on an opponent to his benefit. A player with a high Strength rating will be able to use it to his advantage against weaker opponents.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 257,
+        "translation": ""
+    },
+    {
+        "text": "Aggression reflects a player's attitude in terms of playing mentality but is not necessarily a dirtiness indicator. A more aggressive player will look to involve himself in every incident and get stuck in, perhaps at the expense of a yellow card or two. A less aggressive player may shy away from situations and merely drop into his comfort zone, waiting for the play to find him.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 258,
+        "translation": ""
+    },
+    {
+        "text": "Anticipation covers how well a player can predict and react to an event. If a player has a high attribute here he can read the game well and react to situations quicker than others. This attribute works well with Off the Ball.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 259,
+        "translation": ""
+    },
+    {
+        "text": "Bravery primarily reflects how committed and indeed, brave, a player is. Braver players will risk injury more in situations a more cautious player may shy away from. They'll go in where it hurts and lay it on the line for the team.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 260,
+        "translation": ""
+    },
+    {
+        "text": "Composure is the player's steadiness of mind and ability, particularly with the ball. When faced with a big goalscoring chance or heavy pressure defensively, a player with high Composure will be able to keep his head and more often than not make an intelligent decision which is beneficial to the team.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 261,
+        "translation": ""
+    },
+    {
+        "text": "Concentration reflects a player's mental focus and attention to detail on an event-by-event basis. A high rating here will mean the player can keep a higher focus on proceedings for longer periods of time and be able to respond to incidents late in the game just as well as he did early on. Lower concentration will see players lose focus and perhaps become liable to mistakes at crucial times in the match.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 262,
+        "translation": ""
+    },
+    {
+        "text": "Decisions governs the ability of a player to make a correct choice a majority of the time. This attribute is important in every position but perhaps more so for central defenders and midfielders, who will see a lot of the ball and have a number of options when in possession.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 263,
+        "translation": ""
+    },
+    {
+        "text": "Determination is commitment to succeed. A determined player will give everything in order to win. This ties in with Bravery - players with a high attribute in one of these attributes may also be high in the other as the traits necessary are similar.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 264,
+        "translation": ""
+    },
+    {
+        "text": "Flair is a natural talent for the creative and occasional unpredictability. A player with a lot of Flair will be one of the key attacking components in any team but at the same time may need tactical restraint to get the best out of him. Flair and Vision work well together.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 265,
+        "translation": ""
+    },
+    {
+        "text": "Leadership is the player's ability to affect events or other players. Players with high Leadership will be influential on the pitch and team-mates will tend to rally around these players.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 266,
+        "translation": ""
+    },
+    {
+        "text": "Off the Ball reflects a player's movement without the ball. Similar to Anticipation, this is how well players, particularly attacking ones, can assess a situation and then move off the ball, making themselves available to receive a pass in a dangerous position.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 267,
+        "translation": ""
+    },
+    {
+        "text": "Positioning reflects how good the player is at keeping a good defensive position. For goalkeepers, this is how well they get into the correct position.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 268,
+        "translation": ""
+    },
+    {
+        "text": "Teamwork is mainly how well the player follows tactical instructions and works for and alongside his team-mates. A team full of players with a high rating here will work better as a unit. Players with lower ratings will slack off and not 'buy in' to the team ethos.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 269,
+        "translation": ""
+    },
+    {
+        "text": "Vision refers to a player's ability to see a potential opening, not necessarily exploit it. A player might be able to see something to take advantage of but also requires the technical proficiency to pull it off; this attribute governs how likely they are to visualise something developing or, in the case of a higher rating here, spot something that another player might not.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 270,
+        "translation": ""
+    },
+    {
+        "text": "Work Rate reflects the player's mental drive to work to his full capacities. A high rating will ensure a player wants to work his socks off from start to finish, but he will need the necessary physical attributes to actually be able to pull it off. Nonetheless, it is an admirable trait to have in your team. It does not merely represent a willingness to run - something that would be inappropriate in many positions - but rather the willingness to go above and beyond the regulation call of duty.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 271,
+        "translation": ""
+    },
+    {
+        "text": "The Corners attribute reflects how well the player takes a corner. Taking advantage of set-pieces is important, and having a capable corner taker to put the ball into key areas is useful.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 272,
+        "translation": ""
+    },
+    {
+        "text": "Crossing indicates a player's proficiency at crossing the ball from wide areas into the penalty box.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 273,
+        "translation": ""
+    },
+    {
+        "text": "Dribbling refers to the player's ability to run with the ball and manipulate it under close control. This is purely his proficiency with the ball at his feet - his Pace, Acceleration, Agility, and Balance will all aid his dribbling in different circumstances, and whilst a higher Dribbling attribute will also help him in different situations, Dribbling alone isn't enough to get by.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 274,
+        "translation": ""
+    },
+    {
+        "text": "Finishing: The player's ability to put the ball in the back of the net when presented with a chance. A high Finishing attribute will put the shot on target a majority of the time as a bare minimum but, compared to a player with poorer Finishing, will find the places where the goalkeeper can't save it. This is purely the ability of the player to perform an accurate shot - Composure and Decisions will also impart on the ability of a player to score consistently.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 275,
+        "translation": ""
+    },
+    {
+        "text": "First Touch: How good a player's first touch is when receiving possession. A higher rating will ensure that the player can corral the ball quicker and put it in a useful position to then act upon. Players with lower ratings here will struggle to control the ball as adeptly and may be prone to losing the ball if closed down quickly.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 276,
+        "translation": ""
+    },
+    {
+        "text": "Free Kicks reflects how good at taking free kicks the player is. It applies to both direct shots at goal and deliveries into dangerous areas from wider or deeper positions. A player who is proficient in taking free kicks can be a valuable commodity - scoring five free kicks a season and adding five more assists from them can be a huge bonus.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 277,
+        "translation": ""
+    },
+    {
+        "text": "Heading is a player's competence in aerial situations. Heading applies to all situations and is only about the player's ability to head the ball well. Jumping Reach, Height, and to a lesser extent Strength all play a part in combination with heading to utilise the attribute to greater effect.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 278,
+        "translation": ""
+    },
+    {
+        "text": "Long Shots is the player's prowess at shooting from distance - from outside the penalty area. It is largely a stand-alone attribute but pay attention to any PPMs the player may have which complement their Long Shots rating.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 279,
+        "translation": ""
+    },
+    {
+        "text": "Long Throws covers the ability of the player to perform a long throw, which can be taken advantage of in attacking situations.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 280,
+        "translation": ""
+    },
+    {
+        "text": "Marking shows how well players, mainly defensive types, defend an opponent. Marking alone will see them do a good job if the attribute is high, but remember that other attributes - Strength, Positioning, Anticipation - will play a part in the effectiveness of the marking, as well as the comparable physical statures of the two players.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 281,
+        "translation": ""
+    },
+    {
+        "text": "Passing: How good the player is at passing the ball. His Technique and passing ability will determine his success at passing over longer distances.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 282,
+        "translation": ""
+    },
+    {
+        "text": "Penalties: The ability of the player from the penalty spot. A player with a high rating here will be more confident and capable from 12 yards.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 283,
+        "translation": ""
+    },
+    {
+        "text": "Technique is the aesthetic quality of a player's technical game - how refined they appear to be with the ball. A player with high Technique will be more likely to pull off a tricky pass or a cross-field ball with greater ease than someone less technically able. This in turn affects a number of technical attributes - poorer Technique will let a player down.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 284,
+        "translation": ""
+    },
+    {
+        "text": "Aerial Ability is the goalkeeper's physical ability in aerial situations. Taller goalkeepers will typically have a higher rating here as they are naturally pre-disposed to being able to reach areas shorter goalkeepers cannot, but there will be exceptions. This attribute works in connection with a number of other goalkeeping attributes in order to determine proficiency in dealing with the numerous aerial situations they will encounter during a match.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 285,
+        "translation": ""
+    },
+    {
+        "text": "Command of Area affects how well the goalkeeper takes charge of his penalty area and works with his defensive line. A goalkeeper who commands his entire box (i.e. has a high rating) will be instinctive and look to take charge of situations, especially coming for crosses (therefore working in tandem with Aerial Reach). Do note, however, that a high rating only increases his penchant for coming for crosses and not necessarily claiming them all.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 286,
+        "translation": ""
+    },
+    {
+        "text": "Communication: How well a goalkeeper communicates with his defensive line and organises the defensive side of the team. A higher rating reflects a better communicator and will allow your defence to work more efficiently together, ensuring greater overall stability.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 287,
+        "translation": ""
+    },
+    {
+        "text": "The Eccentricity attribute represents the likelihood of the goalkeeper to do the unexpected and typically act completely unlike a goalkeeper. Things like dribbling out of his area will be commonplace if the Eccentricity attribute is high.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 288,
+        "translation": ""
+    },
+    {
+        "text": "Handling: How securely the goalkeeper holds onto the ball when making a save or coming for a loose ball. Greater Handling will be beneficial in unfavourable weather conditions, but in general a goalkeeper who doesn't give up rebounds will be useful.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 289,
+        "translation": ""
+    },
+    {
+        "text": "Kicking is the physical capability of a goalkeeper to kick the ball - this purely defines the distance he can reach with a kick from hand or from the ground. his Passing rating will define how accurate his kicks are.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 290,
+        "translation": ""
+    },
+    {
+        "text": "One on Ones: The ability of the goalkeeper to do well when faced with an opponent in a one on one situation. Higher attributes will see goalkeepers attempt to impose themselves and win the ball with confidence.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 291,
+        "translation": ""
+    },
+    {
+        "text": "Reflexes show how good the goalkeeper is at reacting to unpredictable events. If he has a high Reflexes rating, he will be able to respond to the unforeseen with more success and be able to pull off highlight reel saves, or clear the ball to safety.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 292,
+        "translation": ""
+    },
+    {
+        "text": "Rushing Out: How good the goalkeeper is at coming off his line to react to through balls and similar situations. Goalkeepers will also benefit from having high Pace and Acceleration attributes in combination with Rushing Out.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 293,
+        "translation": ""
+    },
+    {
+        "text": "Tendency to Punch determines whether a goalkeeper will catch the ball when he can, or whether he prefers to punch it clear. A higher rating reflects a tendency to punch most things clear, even when it may be possible to hold onto the ball.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 294,
+        "translation": ""
+    },
+    {
+        "text": "Throwing: How good the goalkeeper's distribution is with his arms. A higher rating will increase the accuracy of his throws, although Strength imparts on the distance he is able to reach.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 295,
+        "translation": ""
+    },
+    {
+        "text": "A goalkeeper's ability to save penalties is initially governed by his Anticipation, Reflexes, and Concentration in reacting to the moment the ball is struck. His Acceleration will help his immediate chances of reaching the ball successfully, whilst his Agility, Reflexes and Handling will ultimately determine whether or not he pulls off the save.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 296,
+        "translation": ""
+    },
+    {
+        "text": "Much Higher Tempo: Instructs the team to go about their business in a more urgent fashion, moving the ball around quickly and decisively, using the intensity of their approach to unsettle the opposition and eventually tire them out.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 297,
+        "translation": ""
+    },
+    {
+        "text": "Higher Tempo: Instructs the team to go about their business in an urgent fashion, moving the ball around quickly and decisively, using the intensity of their approach to unsettle the opposition.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 298,
+        "translation": ""
+    },
+    {
+        "text": "Normal Tempo: Instructs the team to play in a balanced manner according to the demands of the match. They will often stray into any one of the tempos either side of Normal but will seek to find a happy medium.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 299,
+        "translation": ""
+    },
+    {
+        "text": "Lower Tempo: Instructs the team to go about their business in a considered and patient manner, taking their time with the ball and often retaining possession in order to retain control of the game.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 300,
+        "translation": ""
+    },
+    {
+        "text": "Much Lower Tempo: Instructs the team to go about their business in a more considered and patient manner, taking their time with the ball and often retaining possession with no great short-term purpose, with the intention to retain control of the game.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 301,
+        "translation": ""
+    },
+    {
+        "text": "Width: This allows you to set how wide you want your team to play. The available options range from Narrow through to a Balanced approach and all the way out to the extremes of as Wide as possible.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 302,
+        "translation": ""
+    },
+    {
+        "text": "Defensive Line: Instructs the team on the desired defensive line placement; Deeper will see them hold a line on the edge of their own penalty area, with options right through to Much Higher, which pushes the defence closer to the halfway line.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 303,
+        "translation": ""
+    },
+    {
+        "text": "Prevent Short GK Distribution: Instructs your forward players to press the opposition high up the field in order to stop the goalkeeper being able to distribute the ball over shorter distances to defenders and instead take risks or have to resort to a longer delivery.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 304,
+        "translation": ""
+    },
+    {
+        "text": "Get Stuck In: Instructs your players to be aggressive and strong in the tackle. This may increase the risk of fouls and disciplinary action.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 305,
+        "translation": ""
+    },
+    {
+        "text": "Stay On Feet: Instructs your players to stay on their feet when making tackles instead of going to ground.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 306,
+        "translation": ""
+    },
+    {
+        "text": "Play Out Of Defence: Encourages defenders to pass their way clear from the back rather than clear the ball long.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 307,
+        "translation": ""
+    },
+    {
+        "text": "Focus play down the right flank encourages central midfielders to move closer to the right flank so passes can be focused in that area. This helps create overloads down that side of the pitch and can be used to draw more opposition players to that side of the pitch.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 308,
+        "translation": ""
+    },
+    {
+        "text": "Focus play down the left flank encourages central midfielders to move closer to the left flank so passes can be focused in that area. This helps create overloads down that side of the pitch and can be used to draw more opposition players to that side of the pitch.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 309,
+        "translation": ""
+    },
+    {
+        "text": "Pass Into Space: Instructs your players to look to make passes into open space.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 310,
+        "translation": ""
+    },
+    {
+        "text": "Shorter Passing: Instructs your players to adopt a style of play based around shorter passing and greater ball retention.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 311,
+        "translation": ""
+    },
+    {
+        "text": "Mixed Passing: Instructs your players to adopt a mixed style of passing appropriate for the situation.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 312,
+        "translation": ""
+    },
+    {
+        "text": "More Direct Passing: Instructs your players to adopt a style of passing based around a quicker transition from back to front, with the ball covering long distances in a shorter amount of time.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 313,
+        "translation": ""
+    },
+    {
+        "text": "Be More Expressive: Allows more creative players the freedom to play the game with additional creativity and flair outside of the confines of a team's tactical setup.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 314,
+        "translation": ""
+    },
+    {
+        "text": "Be More Disciplined: Asks players to play as part of a robust and focused tactical shape in order to make the team a stronger collective group. It may come at the expense of some individual expression.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 315,
+        "translation": ""
+    },
+    {
+        "text": "Hit Early Crosses: Instructs players to get the ball into the penalty area with early crosses as soon as they receive the ball in a position to do so.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 316,
+        "translation": ""
+    },
+    {
+        "text": "Look For Overlap: Instructs your players to hold onto the ball and look for an overlapping player in support, most likely a marauding full-back.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 317,
+        "translation": ""
+    },
+    {
+        "text": "Shoot On Sight: Instructs your players to shoot when the opportunity arises instead of waiting for a more clear-cut opening.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 318,
+        "translation": ""
+    },
+    {
+        "text": "Work Ball Into Box: Instructs your players to work hard for their opening, remaining patient and not forcing the issue but rather retaining the ball until the breakthrough occurs.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 319,
+        "translation": ""
+    },
+    {
+        "text": "Mixed Crosses: Instructs your players to deliver a varied range of crosses from the options immediately following this one.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 320,
+        "translation": ""
+    },
+    {
+        "text": "Float Crosses: Instructs your players to play high, floating crosses into the penalty area with the intention for the ball to hang in the air to allow a forward to position himself sufficiently to take advantage.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 321,
+        "translation": ""
+    },
+    {
+        "text": "Whipped Crosses: Instructs your players to deliver balls with pace, dip and swerve in order to make it as hard as possible for defenders to deal with them.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 322,
+        "translation": ""
+    },
+    {
+        "text": "Low Crosses: Instructs your players to play quick and powerful crosses into the penalty area with the intention of catching a defender off guard against a quicker forward with good movement.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 323,
+        "translation": ""
+    },
+    {
+        "text": "Run At Defence: Instruct players to run at the opposition more than your tactics allow by default.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 324,
+        "translation": ""
+    },
+    {
+        "text": "Dribble Less: Instruct players to adopt a pass-first mentality rather than retain possession and dribble their way into attacking situations.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 325,
+        "translation": ""
+    },
+    {
+        "text": "Stick To Positions: Instructs players to stick to their primary duties in their assigned position. It does not allow for fluidity of movement.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 326,
+        "translation": ""
+    },
+    {
+        "text": "Roam From Positions: Instructs players to be more creative and fluid with their positional locations on the pitch, demanding sufficient tactical awareness so that one player is able to fill in for another who has roamed from his position.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 327,
+        "translation": ""
+    },
+    {
+        "text": "You can use player instructions to complement your team instructions and allow your key players to utilise the strengths in their game.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 328,
+        "translation": ""
+    },
+    {
+        "text": "The average team will suffer between 50 and 70 first-team injuries per season, which, for a 25-man squad, means an average of 2.5 injuries per player.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 329,
+        "translation": ""
+    },
+    {
+        "text": "Players are no more susceptible to acquiring injuries during training than they are during a match. The underlying cause is typically more important than the incident in which it occurred.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 330,
+        "translation": ""
+    },
+    {
+        "text": "Your training schedule will have a considerable impact on your players' susceptibility to injury. Pay particular attention to their workload and heed the advice of your backroom staff where they have concerns.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 331,
+        "translation": ""
+    },
+    {
+        "text": "The vast majority of injuries last fewer than 28 days, with more than half of those resulting in absences of less than a week.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 332,
+        "translation": ""
+    },
+    {
+        "text": "Your playing style will have an impact on the likelihood of players becoming injured. The more you ask them to do, and the greater the intensity at which you ask them to do it, the higher the risk is of them suffering some misfortune.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 333,
+        "translation": ""
+    },
+    {
+        "text": "A player in the 'Red Zone' is at an enhanced risk of becoming injured through over-use. These players should be considered for immediate rest until they are at a more appropriate fitness level to resume playing.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 334,
+        "translation": ""
+    },
+    {
+        "text": "Your training schedules should be appropriate for different times during the year. Pre-season schedules can afford to be heavier in order to achieve readiness for the first game of the season, but in-season schedules should take into account the demands of the fixture list and the ongoing physical condition of your players.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 335,
+        "translation": ""
+    },
+    {
+        "text": "There is a fine balance to be achieved when rotating your squad. Players require both adequate rest and enough playing time for suitable match sharpness, and careful forward planning can help ensure a fit and available squad for the long-term.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 336,
+        "translation": ""
+    },
+    {
+        "text": "There will be times when you will curse your lack of luck on the injury front. Make sure you check the Injury Table on the Competition screen to see how other teams fare in the same situation.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 337,
+        "translation": ""
+    },
+    {
+        "text": "A player with an increasing chance of being injured will become increasingly visible to you, primarily through physio reports and their player profile. Careful management of their situations can reduce the long-term damage done to both them and to your chances of success.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 338,
+        "translation": ""
+    },
+    {
+        "text": "Some injuries, whilst contributing towards the overall total for your team, can be played through via the use of protective equipment at little risk of the player suffering further for doing so. Consider using this option where available and affordable.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 339,
+        "translation": ""
+    },
+    {
+        "text": "Specialist treatment for more severe injuries will typically reduce the player's time on the sidelines significantly. It comes at a premium cost but can be highly worthwhile.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 340,
+        "translation": ""
+    },
+    {
+        "text": "Make sure a player is eased back into regular playing time when returning from a long-term injury. Use your reserve and developmental teams to slowly build up his fitness before allowing him to play 90 minutes.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 341,
+        "translation": ""
+    },
+    {
+        "text": "Ensure, where possible, that a player isn't thrust into playing after a long spell out of the team. A player who is both physically fit and match sharp stands a better chance of playing well and avoiding injury at the same time.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 342,
+        "translation": ""
+    },
+    {
+        "text": "A competent and comprehensive medical department will considerably help injury prevention and rehabilitation. Use their expertise and knowledge to help you make informed decisions about your players.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 343,
+        "translation": ""
+    },
+    {
+        "text": "Players can be mentored up until the age of 24 before the effect then diminishes. The effect is more pronounced at younger ages.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 344,
+        "translation": ""
+    },
+    {
+        "text": "Players are more likely to take to mentoring when they have played fewer than 100 senior matches.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 345,
+        "translation": ""
+    },
+    {
+        "text": "Players are more likely to be influenced by those further up the hierarchy when it comes to mentoring.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 346,
+        "translation": ""
+    },
+    {
+        "text": "Players are more likely to take to mentoring if they have a good social connection with the players they're working with.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 347,
+        "translation": ""
+    },
+    {
+        "text": "Injury Susceptibility reflects a combination of factors, including Injury Proneness, injury history, Physical Condition and Training, to give an assessment of a player's current likelihood of injury.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 348,
+        "translation": ""
+    },
+    {
+        "text": "Areas associated with injuries, like a player's Body Status, are overseen by Physiotherapists.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 349,
+        "translation": ""
+    },
+    {
+        "text": "Serious or Career-Threatening Injuries can affect a player's Bravery, but they may be able to recover from it eventually.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 350,
+        "translation": ""
+    },
+    {
+        "text": "Hamstring, Knee Ligament and Achilles injuries can affect a player's Pace and Acceleration, either in the short-term or on a permanent basis.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 351,
+        "translation": ""
+    },
+    {
+        "text": "Injuries affecting the spine or the shoulders can affect a player's agility, either in the short-term or on a permanent basis.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 352,
+        "translation": ""
+    },
+    {
+        "text": "If a player suffers a serious injury, his attributes could decrease as a result of both the severity of the injury and time spent on the sidelines.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 353,
+        "translation": ""
+    },
+    {
+        "text": "Every pre-season you have the option to hold an intra-squad friendly where the squad is split into two different teams, or you can arrange for your first team to play against your youth team.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 354,
+        "translation": ""
+    },
+    {
+        "text": "The Tactical Advice Meeting is held before every match to provide you with tips for the coming fixture.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 355,
+        "translation": ""
+    },
+    {
+        "text": "You can set tactical tweaks for the 'next match only' in the pre-match team selection screens, adjusting for each opponent as necessary.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 356,
+        "translation": ""
+    },
+    {
+        "text": "You can customise which match stats are shown to you at half time and full time.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 357,
+        "translation": ""
+    },
+    {
+        "text": "Use the Touchline Tablet to show the information you think is most important during a match. Arm yourself with the information you need to win.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 358,
+        "translation": ""
+    },
+    {
+        "text": "If a player's condition icon displays in green and is full, he is ready to play to full capacity. If it's red and empty, there are significant doubts about his ability to play.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 359,
+        "translation": ""
+    },
+    {
+        "text": "Expected Goals, or xG, is a metric measuring the quality of a shot based on several variables including but not limited to: shot type, shot angle, distance from goal and the position of defending players.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 360,
+        "translation": ""
+    },
+    {
+        "text": "In simple terms, scoring more goals than your xG means you are finishing chances better than expected, whereas scoring less means you are wasting them.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 361,
+        "translation": ""
+    },
+    {
+        "text": "The xG Shot Map shows where your best chances were taken from and whether your team put them away.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 362,
+        "translation": ""
+    },
+    {
+        "text": "You can use Recruitment Meetings before and near the end of each transfer window to set up short-term focuses for your scouts in the areas you think need improving.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 363,
+        "translation": ""
+    },
+    {
+        "text": "You can remove positions from discussion in Recruitment Meetings by selecting 'x' when shown a list of recommendations.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 364,
+        "translation": ""
+    },
+    {
+        "text": "You can view your End of Season Review for every season you've played by going to My History -> Milestones and choosing a season.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 365,
+        "translation": ""
+    },
+    {
+        "text": "At the end of the season you will be presented with a pack detailing the major events from your season.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 366,
+        "translation": ""
+    },
+    {
+        "text": "You can lock players into position on the tactics screen before asking a staff member to fill in the rest of the line-up.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 367,
+        "translation": ""
+    },
+    {
+        "text": "When fielding multiple bids for a player, you can accept an offer and send an ultimatum to the other clubs to match it.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 368,
+        "translation": ""
+    },
+    {
+        "text": "Data analysis graphs can be expanded to be viewed in more detail.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 369,
+        "translation": ""
+    },
+    {
+        "text": "Use the data visualisation graphs to analyse your performances on the pitch and identify where to improve.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 370,
+        "translation": ""
+    },
+    {
+        "text": "You can track a player's developmental progress on their Development -> Progress screen.",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced",
+        "id": 371,
+        "translation": ""
+    },
+    {
+        "text": "When preparing to trigger a high press, try to identify players in the opposition's defensive line with poor Composure, Technique and First Touch to target and force into mistakes.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 372,
+        "translation": ""
+    },
+    {
+        "text": "Make sure you have your team trigger a high press when a weaker opposition defensive player receives the ball. This will improve the chances of them conceding possession in valuable areas.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 373,
+        "translation": ""
+    },
+    {
+        "text": "Try to limit the high press to be triggered on a single opposition defensive player. Attempting to trigger on multiple players can have a negative impact on the team's pressing structure.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 374,
+        "translation": ""
+    },
+    {
+        "text": "If the opposition has a defensive player with very good Composure, Technique and First Touch, it might be advisable to never trigger a press on them, as they have the skills to break the press.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 375,
+        "translation": ""
+    },
+    {
+        "text": "If the opposition has several defensive players who are skilled at evading the press, be sure to focus on the weakest, or perhaps avoid triggering a press altogether in these circumstances.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 376,
+        "translation": ""
+    },
+    {
+        "text": "When considering a pressing scheme in any area of the pitch, try to identify the opposition player least comfortable in possession and direct the trigger there.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 377,
+        "translation": ""
+    },
+    {
+        "text": "Always try to ensure that a maximum of one opposition player is identified as the potential trigger point for a press. Attempting to trigger a press on more than one player will likely result in diminishing returns and can compromise the team's defensive structure.",
+        "new": "true",
+        "category": "Match",
+        "level": "Advanced",
+        "id": 378,
+        "translation": ""
+    },
+    {
+        "id": 379,
+        "text": "You can wrap up a press conference when you want, provided you have answered enough questions to satisfy the journalists who have gathered there. Not every question has to be answered.",
+        "translation": "",
+        "new": "true",
+        "category": "GUI",
+        "level": "Advanced"
+    },
+    {
+        "id": 380,
+        "text": "The quick flicks, located in the title bar, allow you to scroll through similar in-game items. For example, using the quick flicks on the player profile screen will cycle through all the players associated with the player's team.",
+        "translation": "",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner"
+    },
+    {
+        "id": 381,
+        "text": "If you are heavy favourites for an upcoming match, casting doubts on your team can sometimes make your side even more determined to prove you wrong.",
+        "translation": "",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner"
+    },
+    {
+        "id": 382,
+        "text": "You can resign from your current team by selecting 'Resign' from the 'My Contract' menu on the Home screen.",
+        "translation": "",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner"
+    },
+    {
+        "id": 383,
+        "text": "You can retire from the game and remove your manager completely from the game world, by selecting the 'Retire' option from 'My Profile' on the Home screen.",
+        "translation": "",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner"
+    },
+    {
+        "id": 384,
+        "text": "Areas associated with injury risk assessment, like Overall Risk of Injury and Injury Susceptibility, are overseen by Sports Scientists.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 385,
+        "text": "Goalkeeping coaches work with and train both senior and youth goalkeepers.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 386,
+        "text": "You can change the look of the game to tailor it to your style by going to the 'Advanced' section of the Preferences.",
+        "translation": "",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner"
+    },
+    {
+        "id": 387,
+        "text": "When answering questions in press conferences, your players will be listening and may react one way or another to your answers.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner"
+    },
+    {
+        "id": 388,
+        "text": "It is possible to build up positive or negative relationships with journalists through your interaction in press conferences. A good relationship with a journalist may result in favourable reports and softer questions, but a poor one may bring precisely the opposite.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 389,
+        "text": "It is possible to go over and re-establish what has been said in a press conference by going to your personal history and selecting 'Press Conference' from the sub-tab menu.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Beginner"
+    },
+    {
+        "id": 390,
+        "text": "When viewing a player profile for someone playing at another club, you can declare your interest by clicking the appropriate button on the player's profile.",
+        "translation": "",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner"
+    },
+    {
+        "id": 391,
+        "text": "You can get your Assistant Manager to speak to the media and handle press conferences in your place from the 'Staff Responsibilities' section.",
+        "translation": "",
+        "new": "true",
+        "category": "Assistant Manager",
+        "level": "Beginner"
+    },
+    {
+        "id": 392,
+        "text": "Once a player enters the latter stages of their playing career, they will start telling you what their long-term plans are. This will give you an idea of what path they have in mind once they've retired from playing.",
+        "translation": "",
+        "new": "false",
+        "category": "Player Interaction",
+        "level": "Advanced"
+    },
+    {
+        "id": 393,
+        "text": "A good way to help avoid upsetting a dropped player is to warn them that you plan to rest them in advance. The player is less likely to get upset if you tell them you intend to rest them prior to the game.",
+        "translation": "",
+        "new": "false",
+        "category": "Player Interaction",
+        "level": "Advanced"
+    },
+    {
+        "id": 394,
+        "text": "A good way to strengthen your relationship with a player is to sign someone they have recommended to you.",
+        "translation": "",
+        "new": "false",
+        "category": "Player Interaction",
+        "level": "Advanced"
+    },
+    {
+        "id": 395,
+        "text": "Ensure that your players don't become complacent when leading well at half-time. Make sure they get the job done.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 396,
+        "text": "A confidence boost at half-time can often be what your players need to win the second-half and turn a game around.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 397,
+        "text": "Telling your players exactly what you think of them may buck their ideas up. Give them the hairdryer treatment when you feel it is needed, but be aware that some players may become disgruntled and complain to the media.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 398,
+        "text": "Remember how your players react to certain instructions in certain situations. Their mental attributes will determine how effective your instructions are.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 399,
+        "text": "Keep your players happy. Praising wins keeps morale up and provides greater impetus for the team to string good performances together.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 400,
+        "text": "If players are displaying negative body language, harsh team talks are unlikely to improve things. Aim to encourage your players and give them a lift.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 401,
+        "text": "Pre-game expectations will impact on performances. Telling your players you expect a win in games you aren't clear favourites for can often add unnecessary pressure.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 402,
+        "text": "Informing your players that you expect a defeat may see them react with negative body language, although it can have a beneficial effect should you go on to lose as your players may not get too downhearted by events.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 403,
+        "text": "Be more generous with your praise for good performances when playing away from home.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 404,
+        "text": "Be less harsh with your criticism for poor performances when playing away from home.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 405,
+        "text": "Be more demanding of your players when playing at home, where your fans will be more expectant that you push your side on to try to get the right result.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 406,
+        "text": "Team talks can be very useful for body language improvements, but don't always follow the same route. Constantly saying the same thing to your players may have less of an effect in the long-run.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 407,
+        "text": "Think carefully about singling out players for criticism or praise. Only do it when it's merited or risk causing rifts in the squad if the player or their team-mates feel it was unjust.",
+        "translation": "",
+        "new": "false",
+        "category": "teeam",
+        "level": "Beginner"
+    },
+    {
+        "id": 408,
+        "text": "You can offer youth players full-time future contracts which automatically come into effect when they are eligible.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced"
+    },
+    {
+        "id": 409,
+        "text": "First-team coaches only work with and train the senior players, they do not work with or train youth players.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 410,
+        "text": "When consulting your groundsman over pitch dimensions, it is important to keep in mind how your team plays. Having a wide pitch may suit teams that play with wingers whereas it may have a detrimental effect on a team that plays narrow and through the middle.",
+        "translation": "",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner"
+    },
+    {
+        "id": 411,
+        "text": "Should you wish to sign a player who is also interested in joining your club, you can sometimes unsettle them by 'declaring interest', which can make it easier to sign them in the future.",
+        "translation": "",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner"
+    },
+    {
+        "id": 412,
+        "text": "When sending a player out on loan, with the 'Can be recalled' clause active, a club can recall the player at 24 hours' notice.",
+        "translation": "",
+        "new": "false",
+        "category": "Transfers",
+        "level": "Beginner"
+    },
+    {
+        "id": 413,
+        "text": "You can get feedback on the effectiveness of your team talks by selecting 'Team Talk Feedback' from the 'Dynamics' section. This also applies if you set your assistant manager to handle them.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Advanced"
+    },
+    {
+        "id": 414,
+        "text": "When viewing a team screen or person list, a 'Wdn' icon indicates that the player has been withdrawn from international duty by his club manager.",
+        "translation": "",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner"
+    },
+    {
+        "id": 415,
+        "text": "Fitness coaches work with the senior and youth players, but only deal with the physical aspects of training.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 416,
+        "text": "Your Sports Scientists will suggest ways to reduce the risk of players picking up injuries during training.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 417,
+        "text": "Selecting a suitable player to welcome new signings to the club can help them settle in and increases the chances of the two players ending up in the same social group.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 418,
+        "text": "The personality of a player chosen to welcome new signings to the club can in turn influence the personality of the new arrival.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 419,
+        "text": "Younger players can be mentored by more senior team-mates by working in the same training units, where their personalities can be influenced accordingly.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 420,
+        "text": "Setting your managerial profile to have a high 'Level of Discipline' attribute will result in fewer players becoming unhappy under your management.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 421,
+        "text": "Changing the member of the backroom team providing the Development Centre overview report can provide multiple different perspectives on the young players at the club. Try to use as many opinions as possible when making decisions.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 422,
+        "text": "Pay close attention to the 'First Team Candidates' section of the Development Centre and, in particular, the advice offered for each player. These are the players most likely to make an impact in the first team in the very near future.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 423,
+        "text": "Failure to act on players who 'Need Attention' in the Development Centre could have a negative impact on their development. Try to put the players in a position to succeed by acting on the advice offered.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 424,
+        "text": "The Development Centre will provide feedback on the overall strength of the youth team squads at the club. Check this section regularly to ensure any concerns are met and that high standards are maintained.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 425,
+        "text": "The 'Loan Suggestions' section of the Loans tab on the Development Centre will offer advice and feedback on suitable candidates to send out on loan in order to help them progress.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 426,
+        "text": "Ensuring players out on loan are happy where they are is key to making the most of their time away. Select a player from the Loans tab on the Development Centre for a quick overview on how things are going.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 427,
+        "text": "Assigning a Scout to compile a full loan report on one of your players can provide important feedback on how they're getting on while away from the club. This information is present within the Development Centre's 'Loans' tab.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 428,
+        "text": "The Development Centre is the place to look for a detailed breakdown of the strengths and weaknesses of the youth teams at your club.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 429,
+        "text": "Act on the advice given in the Development Centre's youth team sections to ensure the young players at your club are properly positioned to best help them reach their potential.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 430,
+        "text": "If you want to get involved in team selection for the youth teams at your club, you can do so via the Development Centre.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 431,
+        "text": "You can ask your youth team managers to play with a certain tactic or style, use a player in a particular position or role, or include eligible first-team players by using the Development Centre.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 432,
+        "text": "You can control how much playing time your available first-team players get when playing for one of the club's youth teams by setting it in the Development Centre well ahead of kick-off.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 433,
+        "text": "The Development Centre provides a review of both team and individual training for all of your youth teams. Regular visits will help you keep track of how things are going, fix any issues, and take advantage of players who are making the most of their development.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 434,
+        "text": "Youth Team Data Analysts will deliver detailed feedback on recent matches via the relevant team tab in the Development Centre.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 435,
+        "text": "The Development Centre can provide a general insight into the quality and depth of your annual intake of Youth Candidates well in advance of their arrival.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 436,
+        "text": "You can find the Youth Intake Report in the Development Centre every season when they arrive ahead of their match against the youth team.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 437,
+        "text": "Compile a Loan Report on one of your loanees and then visit the Development Centre to receive information on their loan contract, recent performances, general happiness and a complete summary of their loan so far.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 438,
+        "text": "If you're not inclined to look after your youth teams in detail, your backroom staff will handle everything, and the Development Centre provides the platform for you to review their work and get involved where you deem necessary.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 439,
+        "text": "You can request that your youth team coaches limit certain players to a pre-agreed amount of game time from the Development Centre. You might want to do this if you've earmarked any of them for potential first-team involvement shortly after their youth team match.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 440,
+        "text": "Regular visits to the Development Centre will leave you better informed about the younger generations at your club and give you more options in your quest for success.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 441,
+        "text": "The Development Centre section of the sidebar will appear in place of your youth teams if you have not assumed control of them.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 442,
+        "text": "Youth team squad sections of the sidebar will appear alongside the Development Centre should you be in charge of one of them.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 443,
+        "text": "The greeting you choose when talking to a player can affect their body language, both positively and negatively.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 444,
+        "text": "Gestures will be available to you when relevant; use them when you want to emphasise your point.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 445,
+        "text": "You can choose from a number of topics to talk to your player about via the 'Discuss' screen from the player profile.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 446,
+        "text": "You can ask an agent about a player's potential transfer availability via the Transfer -> Ask Agent About Availability option.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 447,
+        "text": "Keep an eye on player and staff body language in interactions to gauge how they are reacting to your comments.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 448,
+        "text": "After a Team Meeting or Press Conference, you will be given a summary by a member of staff informing you of any important developments.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 449,
+        "text": "The Press Conference Atmosphere indicator will inform you as to how you are being received by the press when you speak to them.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 450,
+        "text": "Your invite to a Press Conference will tell you the expected turnout and any likely talking points.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 451,
+        "text": "Your board may recommend that you avoid talking about a specific subject in a press conference, or encourage you to discuss certain subjects.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 452,
+        "text": "Chief Scouts with a higher star rating will increase the size of your scouting team.",
+        "translation": "",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Beginner"
+    },
+    {
+        "id": 453,
+        "text": "Increasing your club reputation over time can help to improve your scouting restrictions.",
+        "translation": "",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Beginner"
+    },
+    {
+        "id": 454,
+        "text": "Increasing your club reputation over time can help to improve your scouting restrictions.",
+        "translation": "",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Advanced"
+    },
+    {
+        "id": 455,
+        "text": "Scouting regions will increase your chances of finding more players outside of active competitions in your save game.",
+        "translation": "",
+        "new": "false",
+        "category": "Scouting",
+        "level": "Advanced"
+    },
+    {
+        "id": 456,
+        "text": "When creating a new FMT career, you can use advanced options to add more nations and increase the database size.",
+        "translation": "",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner"
+    },
+    {
+        "id": 457,
+        "text": "The 'Skip Pre-Season' option in Advanced Setup when creating a new save game will allow you to begin your game right before your first competitive game of the season.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 458,
+        "text": "Unticking 'Remove nation and league restrictions' when creating an FMT career allows you to Add/Remove Leagues later on into your game.",
+        "translation": "",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 459,
+        "text": "The star ratings for staff give you an indication of how good they are on a worldwide basis for that job role.",
+        "translation": "",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner"
+    },
+    {
+        "id": 460,
+        "text": "Use a Director of Football with good Judging Ability and Potential attributes to help identify transfer targets.",
+        "translation": "",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner"
+    },
+    {
+        "id": 461,
+        "text": "You can change player squad numbers at any time by going to the 'Numbers' section on the Squad screen.",
+        "translation": "",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 462,
+        "text": "When starting a new game, be aware that going over the recommended limits shown will significantly slow down your save game.",
+        "translation": "",
+        "new": "false",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 463,
+        "text": "Financial Fair Play is not active in this version, so you don't need to worry about financial fair play restrictions on transfer spend and wages.",
+        "translation": "",
+        "new": "false",
+        "category": "General",
+        "level": "Beginner"
+    },
+    {
+        "id": 464,
+        "text": "Areas associated with injury risk assessment, like Overall Risk of Injury and Injury Susceptibility, are overseen by the Head Physio.",
+        "translation": "",
+        "new": "true",
+        "category": "General",
+        "level": "Advanced"
+    },
+    {
+        "id": 465,
+        "text": "A good Assistant Manager will help man-manage the morale of your players. When on a bad or good run of results, your Assistant will ask you to hold a Team Meeting.",
+        "translation": "",
+        "new": "false",
+        "category": "Assistant Manager",
+        "level": "Beginner"
+    },
+    {
+        "id": 466,
+        "text": "Coaching in training is done 'behind' the scenes. The more you increase your club reputation and improve the training facilities, the better the quality of coaching.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 467,
+        "text": "You can use the team training screen to take control of team training yourself or leave it to your Assistant Manager.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 468,
+        "text": "You can use the tick boxes next to a player's name on the players training screen to take control of player training yourself.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 469,
+        "text": "Tutoring of players occurs organically. Good senior role models will help your youth players develop.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 470,
+        "text": "Clubs with a good Youth Level rating will bring through better youth prospects.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 471,
+        "text": "You can use the Club Vision screen to make a board request to improve your Youth Level.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 472,
+        "text": "When not directly controlling a player's individual training, your coaching team will assign them the appropriate training relative to the position they are playing in.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 473,
+        "text": "A good Head of Youth Development will aid youth player development.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 474,
+        "text": "When your assistant is in control of player training, you can influence their new position training by playing them in a new position.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 475,
+        "text": "You can target opposition players by using your own player instructions during a match and setting man marking.",
+        "translation": "",
+        "new": "false",
+        "category": "Match",
+        "level": "Advanced"
+    },
+    {
+        "id": 476,
+        "text": "You can change tactics at will without needing to worry about your team's tactical familiarity.",
+        "translation": "",
+        "new": "false",
+        "category": "match",
+        "level": "Beginner"
+    },
+    {
+        "id": 477,
+        "text": "Unlockables you have applied can be turned off in your save game. Just go to the Store and select 'Remove from Game'.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 478,
+        "text": "When using the Son Generated unlockable you can name your son, or leave it random.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 479,
+        "text": "To unlock Son Generated, the player must start the 10 years of service during your reign as manager, and retire any time after 10 years.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 480,
+        "text": "Using the No Loan Restrictions unlockable can be a good way to bolster your squad without the need to pay transfer fees.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 481,
+        "text": "Max out your Domestic Player Bias using homegrown players to obtain the No Work Permit unlockable.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 482,
+        "text": "You can use the Dodgy Lasagne unlockable on any team you want. This could be particularly useful if you are counting on other matches going in your favour.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 483,
+        "text": "Magic Sponge unlockables can be used on any player by using the 'Apply Magic Sponge' option on the player injury news item.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 484,
+        "text": "The Rolling Contract unlockable ensures that the player's contract will always be rolling. This is useful to use on a player you don't want to lose on a free transfer.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 485,
+        "text": "When buying a player and selling them on for a large profit, you will unlock No Transfer Windows.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 486,
+        "text": "Winning Manager of the Year will unlock the ability to manage International Teams.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 487,
+        "text": "When using the 'No Sacking' unlockable, no matter what the current board and fan confidence or media reports, the owner(s) will ensure that you keep your job.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 488,
+        "text": "Any 'Boost Bank Balance' funds used will still be deducted from your finances, so use these carefully.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 489,
+        "text": "In competitions where there are limits on foreign or Non-EU players in the match day squad, you can use the 'Nationality Restrictions Lifted' unlockable to remove these restrictions.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 490,
+        "text": "For a more realistic experience, the Attribute Masking will hide any unknown player's attributes until they are scouted.",
+        "translation": "",
+        "new": "false",
+        "category": "Unsorted",
+        "level": "Beginner"
+    },
+    {
+        "id": 491,
+        "text": "Youth team coaches only train youth players, they do not work with or train senior players.",
+        "translation": "",
+        "new": "false",
+        "category": "Training",
+        "level": "Beginner"
+    },
+    {
+        "id": 492,
+        "text": "When viewing a team screen or person list, a 'Lrn' icon indicates that the player is currently learning from an experienced player at the club.",
+        "translation": "",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner"
+    },
+    {
+        "id": 493,
+        "text": "When viewing a team screen or person list, a 'Tut' icon indicates that the player is currently acting as mentor for a youngster at the club.",
+        "translation": "",
+        "new": "false",
+        "category": "GUI",
+        "level": "Beginner"
+    }
+]
