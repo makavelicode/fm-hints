@@ -1,9 +1,8 @@
-node_modules/
-client/.env
-.build/
-.dist/
-.idea/
-client/yarn.lock
-client/package-lock.json
+**/node_modules/
+**/.env
+**/.build/
+**/.dist/
+**/.idea/
+**/yarn.lock
+**/package-lock.json
 .DS_Store
-server/node_modules
