@@ -1,4 +1,4 @@
-.node_modules/
+node_modules/
 client/.env
 .build/
 .dist/
@@ -6,3 +6,4 @@ client/.env
 client/yarn.lock
 client/package-lock.json
 .DS_Store
+server/node_modules
