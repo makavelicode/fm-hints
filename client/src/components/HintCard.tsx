@@ -28,9 +28,6 @@ const HintCard: React.FC<HintCardProps> = ({ hint, loading }) => {
 							<Typography variant="h6" gutterBottom>
 								Hint: {hint.text}
 							</Typography>
-							<Typography variant="body2" color="#BB86FC">
-								Translation: {hint.translation}
-							</Typography>
 						</>
 					)
 				)}
