@@ -1,19 +1,19 @@
-import React, { useState } from "react";
-import { Container, Button, Typography } from "@mui/material";
+import React from "react";
+import { Container} from "@mui/material";
 import { Hint } from "./entities/Hint";
-import HintCard from "./components/HintCard";
-import CategoryList from "./components/CategoryList";
-import CategoryHints from "./components/CategoryHints";
 import axios from 'axios';
+import RandomHintView from "./views/RandomHintView";
+import CategoriesView from "./views/CategoriesViews";
+import CategoryHintsView from "./views/CategoryHintsView";
 
 type View = "random" | "categories" | "category";
 
 const Home: React.FC = () => {
-	const [currentHint, setCurrentHint] = useState<Hint | null>(null);
-	const [loading, setLoading] = useState<boolean>(false);
-	const [view, setView] = useState<View>("random");
-	const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
-	const [filteredHints, setFilteredHints] = useState<Hint[]>([]);
+	const [currentHint, setCurrentHint] = React.useState<Hint | null>(null);
+	const [loading, setLoading] = React.useState<boolean>(false);
+	const [view, setView] = React.useState<View>("random");
+	const [selectedCategory, setSelectedCategory] = React.useState<string | null>(null);
+	const [filteredHints, setFilteredHints] = React.useState<Hint[]>([]);
 	const [hints, setHints] = React.useState<Hint[]>([]);
 
 	React.useEffect(() => {
@@ -57,59 +57,29 @@ const Home: React.FC = () => {
 	return (
 		<Container maxWidth="xl" sx={{ paddingTop: 4 }}>
 			{view === "random" && (
-				<>
-					<HintCard hint={currentHint} loading={loading} />
-					<Button
-						variant="contained"
-						color="primary"
-						onClick={getRandomHint}
-						sx={{ marginTop: 2, marginRight: 2 }}
-					>
-						Show Another Random Hint
-					</Button>
-					<Button
-						variant="contained"
-						color="secondary"
-						onClick={() => setView("categories")}
-						sx={{ marginTop: 2, marginRight: 2 }}
-					>
-						Categories
-					</Button>
-				</>
+				<RandomHintView
+					currentHint={currentHint}
+					loading={loading}
+					onShowRandomHint={getRandomHint}
+					onShowCategories={() => setView("categories")}
+				/>
 			)}
 
 			{view === "categories" && (
-				<>
-					<Typography variant="h4" gutterBottom>
-						Select a Category
-					</Typography>
-					<CategoryList hints={hints} onSelectCategory={filterHintsByCategory} />
-					<Button
-						variant="contained"
-						color="secondary"
-						onClick={() => setView("random")}
-						sx={{ marginTop: 2 }}
-					>
-						Back
-					</Button>
-				</>
+				<CategoriesView
+					hints={hints}
+					onSelectCategory={filterHintsByCategory}
+					onBack={() => setView("random")}
+				/>
 			)}
 
 			{view === "category" && selectedCategory && (
-				<>
-					<Typography variant="h4" gutterBottom>
-						Hints for Category: {selectedCategory}
-					</Typography>
-					<CategoryHints hints={filteredHints} loading={loading} />
-					<Button
-						variant="contained"
-						color="secondary"
-						onClick={() => setView("categories")}
-						sx={{ marginTop: 2, marginBottom: 10 }}
-					>
-						Back to Categories
-					</Button>
-				</>
+				<CategoryHintsView
+					filteredHints={filteredHints}
+					selectedCategory={selectedCategory}
+					loading={loading}
+					onBackToCategories={() => setView("categories")}
+				/>
 			)}
 		</Container>
 	);
